@@ -1,5 +1,5 @@
 return function()
-    loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/shlexware/Rayfield/main/source.lua"))()
 
     local Window = Rayfield:CreateWindow({
         Name = "0xWare",
